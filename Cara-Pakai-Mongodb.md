@@ -32,6 +32,11 @@ SQL - Javascript (mongodb)
 - masuk sampai folder bin
 - ketik perintah mongod --dbpath=data
 
+# menggunakan mongodb shell 
+- mongodb shell untuk memberikan perintah untuk membuat database/manipulasi database
+- extract archive yg sudah didownload, masuk sampai ke folder 'bin' 
+- beri perintah 'mongosh mongodb://host:port/namadatabase'
+
 
 
 
