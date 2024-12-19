@@ -14,8 +14,8 @@ SQL - Javascript (mongodb)
 - pilih windows, packagenya: zip, version: (current)
 
 ## jalankan mongodb 
-- buat folder untuk simpan data mongodb 
-- gunakan perintah bin/mongodb --dbpath=lokasi/folder/data
+- buat folder untuk simpan data mongodb, contoh: folder 'data', foldernya di dalam folder 'bin'
+- gunakan perintah bin/mongod --dbpath=lokasi/folder/data
 - untuk stop, klik ctrl+C
 
 ## mongodb client / mongodb compass
@@ -23,6 +23,14 @@ SQL - Javascript (mongodb)
 - jika ingin konek ke mongodb, harus pake aplikasi client 
 - pake aplikasi, mongodb compass 
 - [mongodb.com/products/compass](mongodb.com/products/compass)
+
+## mongo client 
+- setelah install app client, kita bisa konek ke mongodb server
+
+## konek ke mongodb server 
+- masuk ke folder hasil ekstrak 'mongodb-windows-x86_64-8.0.4'
+- masuk sampai folder bin
+- ketik perintah mongod --dbpath=data
 
 
 
